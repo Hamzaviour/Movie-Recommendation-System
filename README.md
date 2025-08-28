@@ -25,42 +25,21 @@ A professional Machine Learning-powered movie recommendation system built with *
 **Deploy to Streamlit Cloud**: [Click here to deploy](https://share.streamlit.io)
 
 
-## ⚡ Quick Start
-
-### 1. Clone the Repository
-```bash
-git clone https://github.com/YOUR_USERNAME/movie-recommendation-system.git
-cd movie-recommendation-system
-```
-
-### 2. Install Dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 3. Run the Application
-```bash
-streamlit run app.py
-```
-
-### 4. Open in Browser
-Navigate to `http://localhost:8501`
-
 ## 📁 Project Structure
 
 ```
 movie-recommendation-system/
 ├── app.py                          # Main Streamlit application
 ├── requirements.txt                # Python dependencies
-├── movie_recommendation_system.ipynb # Jupyter notebook with analysis
+├── movie_recommendation_system.ipynb 
 ├── u.data                         # User ratings dataset
 ├── u.item                         # Movie information dataset
 ├── u.user                         # User demographics dataset
 ├── .streamlit/
 │   ├── config.toml                # Streamlit configuration
-│   └── secrets.toml               # API keys
-├── .gitignore                     # Git ignore rules
-└── README.md                      # This file
+│   └── secrets.toml               
+├── .gitignore                   
+└── README.md                      
 ```
 
 
