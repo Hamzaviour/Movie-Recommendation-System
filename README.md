@@ -6,6 +6,10 @@ A professional Machine Learning-powered movie recommendation system built with *
 ![Streamlit](https://img.shields.io/badge/streamlit-v1.28+-red.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
+## 🚀 Live Demo
+
+🌐 **[Try the Live Application](https://movie-recommendation-system-by-hamza.streamlit.app/)**
+
 ## ✨ Features
 
 - **Multiple Recommendation Algorithms**:
@@ -20,9 +24,21 @@ A professional Machine Learning-powered movie recommendation system built with *
   - Real-time movie poster fetching
   - User demographics display
 
-## 🚀 Live Demo
+## Setup Instructions
 
-**Deploy to Streamlit Cloud**: [Click here to deploy](https://share.streamlit.io)
+1. **Install Dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+2. **Prepare Dataset**
+   - Ensure `u.item,u.data,u.user` is in the same directory as `app.py`
+   - The dataset should contain movies data
+
+3. **Run the Application**
+   ```bash
+   streamlit run app.py
+   ```
 
 
 ## 📁 Project Structure
@@ -52,9 +68,6 @@ movie-recommendation-system/
 4. **Get Recommendations**: Click the button to generate personalized suggestions
 5. **View Results**: See movie posters, titles, and recommendation scores
 
-## 🚀 Deployment
-
-
 
 ## 📊 Dataset
 
@@ -64,7 +77,7 @@ This project uses the **MovieLens 100K Dataset**:
 - **Movie information**: titles, genres, release dates
 - **Rating scale**: 1-5 stars
 
-## 🤖 Machine Learning Algorithms
+## Machine Learning Algorithms
 
 ### 1. User-Based Collaborative Filtering
 - Finds users with similar preferences
@@ -84,16 +97,16 @@ This project uses the **MovieLens 100K Dataset**:
 ## 🎨 Screenshots
 
 ### Main Interface
-![Main Interface](screenshots/main_interface.png)
+<img width="958" height="437" alt="main interference" src="https://github.com/user-attachments/assets/f726390d-98d5-4186-99c9-62e237becb52" />
 
 ### Recommendations
-![Recommendations](screenshots/recommendations.png)
+<img width="960" height="441" alt="recommendations" src="https://github.com/user-attachments/assets/f3e2c659-b493-4b9d-a37b-261ae58bd078" />
 
 
 
 ## 🙏 Acknowledgments
 
-- MovieLens dataset by GroupLens Research
+- MovieLens dataset by Kaggle
 - TMDB for movie poster API
 - Streamlit for the amazing framework
 - scikit-learn for machine learning algorithms
